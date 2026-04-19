@@ -1,0 +1,13 @@
+.git
+.gitignore
+node_modules
+dist
+out
+*.vsix
+.vscode
+.claude
+README.md
+Dockerfile
+.dockerignore
+.env*
+*.log
